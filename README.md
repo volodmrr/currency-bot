@@ -10,8 +10,13 @@ The channel is not in the source — it comes from the `CHANNEL` secret.
 npm install
 npx wrangler login
 
-# Put all secrets into .dev.vars (see .dev.vars.example) — gitignored,
-# uploaded on every deploy.
+# Set secrets (see .dev.vars.example for the full list)
+npx wrangler secret put CHANNEL        # Telegram channel username, no @
+npx wrangler secret put ANTHROPIC_API_KEY
+npx wrangler secret put TELEGRAM_BOT_TOKEN
+npx wrangler secret put OWNER_CHAT_ID
+npx wrangler secret put GITHUB_TOKEN   # fine-grained PAT, Contents: read+write on this repo
+
 npm run deploy
 ```
 
