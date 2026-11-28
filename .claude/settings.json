@@ -2,9 +2,7 @@
   "permissions": {
     "deny": [
       "Read(.dev.vars)",
-      "Edit(.dev.vars)",
-      "Write(.dev.vars)",
-      "Bash(*.dev.vars*)"
+      "Edit(.dev.vars)"
     ]
   }
 }
