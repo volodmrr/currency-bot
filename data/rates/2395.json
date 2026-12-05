@@ -1,0 +1,19 @@
+{
+  "messageId": 2395,
+  "postedAt": "2026-12-05T09:01:19+00:00",
+  "status": "parsed",
+  "rates": [
+    {
+      "currency": "USD",
+      "quoteCurrency": "UAH",
+      "buy": 45.1,
+      "sell": 45.25
+    },
+    {
+      "currency": "USDT",
+      "quoteCurrency": "USD",
+      "buy": 1.027,
+      "sell": 1.052
+    }
+  ]
+}
